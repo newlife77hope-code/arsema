@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education</title>
+<link rel="stylesheet" href="skils.css">
+
+</head>
+<body>
+<header>
+<nav>
+<div class="logo">Elsa Leul</div>
+<ul class="nav-links">
+<li><a href="./index.html">Home</a></li>
+<li><a href="./about.html">About</a></li>
+<li><a href="./education.html">Education</a></li>
+<li><a href="./skils.html">Skills</a></li>
+<li><a href="./project.html">Projects</a></li>
+<li><a href="./contact.html">Contact</a></li>
+</ul>
+<div class="burger"><div></div><div></div><div></div></div>
+</nav>
+</header>
+
+<section class="section skills">
+<h2>My Skills</h2>
+<ul>
+<li>C++</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+</section>
+
+<footer>
+<p>&copy; 2025 Elsa Leul Yohannes</p>
+</footer>
+
+<script>
+const burger=document.querySelector('.burger');
+const nav=document.querySelector('.nav-links');
+burger.addEventListener('click',()=>{nav.classList.toggle('nav-active');});
+const sections=document.querySelectorAll('.section');
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');}})},{threshold:0.3});
+sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+      .contact-intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .contact-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .contact-card-item {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 5px solid var(--primary-color); /* Emphasize with primary color */
+        }
+
+        .contact-card-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .contact-card-item .icon {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .contact-card-item h4 {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .contact-card-item p {
+            margin-bottom: 0;
+        }
+
+        .contact-card-item a {
+            font-weight: bold;
+        }
+
+        .contact-social-icons {
+            margin-top: 15px;
+        }
+
+        .contact-social-icons a {
+            display: inline-block;
+            margin: 0 8px;
+            font-size: 1.8em;
+            color: var(--secondary-color);
+            transition: color 0.3s ease;
+        }
+
+        .contact-social-icons a:hover {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .form-heading {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 30px;
+            font-size: 2em;
+            color: var(--secondary-color);
+        }
+.nav-links{list-style:none;display:flex;}
+.nav-links li{margin-left:20px;}
+.nav-links a{color:white;text-decoration:none;font-weight:500;transition:0.3s;}
+.nav-links a:hover{color:#0c0b00;}
+        /* Responsive adjustments */
+                @media (max-width: 768px) {
+            .contact-card-item {
+                padding: 25px;
+            }
+            .contact-card-item .icon {
+                font-size: 2em;
+            }
+            .contact-social-icons a {
+                font-size: 1.5em;
+            }
+        }
+        header{background:#4CAF50;color:white;padding:15px 20px;position:sticky;top:0;z-index:1000;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+        #form-group{
+            text-align: center;
+        }

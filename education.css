@@ -1,0 +1,28 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{line-height:1.6;background:#f9f9f9;}
+header{background:#4CAF50;color:white;padding:15px 20px;position:sticky;top:0;z-index:1000;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+nav{display:flex;justify-content:space-between;align-items:center;}
+.logo{font-size:1.8rem;font-weight:bold;}
+.nav-links{list-style:none;display:flex;}
+.nav-links li{margin-left:20px;}
+.nav-links a{color:white;text-decoration:none;font-weight:500;transition:0.3s;}
+.nav-links a:hover{color:#0c0b00;}
+.burger{display:none;cursor:pointer;flex-direction:column;}
+.burger div{width:25px;height:3px;background:white;margin:4px;transition:0.3s;}
+.section{padding:80px 20px;text-align:center;transition:all 0.8s ease;opacity:0;transform:translateY(30px);}
+.section.visible{opacity:1;transform:translateY(0);}
+.section h2{font-size:2rem;margin-bottom:20px;color:#333;}
+.section p,.section ul{font-size:1.1rem;color:#555;}
+ul{list-style:none;padding:0;}
+ul li{background:#fff;margin:10px auto;padding:15px;max-width:400px;border-radius:8px;box-shadow:0 3px 6px rgba(0,0,0,0.1);transition:transform 0.3s;}
+ul li:hover{transform:translateY(-5px);}
+.projects .project-card{background:#fff;padding:20px;margin:15px auto;max-width:400px;border-radius:10px;box-shadow:0 4px 8px rgba(0,0,0,0.15);transition: transform 0.3s, box-shadow 0.3s;}
+.projects .project-card:hover{transform:translateY(-5px);box-shadow:0 8px 16px rgba(0,0,0,0.2);}
+form{display:flex;flex-direction:column;max-width:400px;margin:auto;}
+input,textarea{padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:8px;}
+button{padding:12px;border:none;background:#4CAF50;color:white;border-radius:8px;cursor:pointer;font-weight:500;transition:0.3s;}
+button:hover{background:#45a049;}
+footer{text-align:center;padding:20px;background:#333;color:white;margin-top:20px;}
+@media(max-width:768px){.nav-links{display:none;flex-direction:column;width:100%;background:#4CAF50;}.nav-links li{margin:15px 0;}.burger{display:flex;}}
+.nav-active{display:flex !important;}
+html{scroll-behavior:smooth;}
